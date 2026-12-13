@@ -5,4 +5,5 @@
 ## Author: Opcow
 ## IconTexture: Interface\Icons\INV_Misc_Spyglass_03
 ## SavedVariables: OpcowsQuarryDB
+## X-Curse-Project-ID: 1872808
 OpcowsQuarry.lua
