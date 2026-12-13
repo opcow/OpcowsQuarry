@@ -1,6 +1,6 @@
 # Opcow's Quarry
 
-One button or key that finds the creature you're hunting, and an alert when its nameplate shows up.
+A button and key that target the creatures you're hunting, follow your quest kills, and alert you when they come into sight.
 
 The button runs this macro with your quarry's name filled in, so you never edit it again:
 
