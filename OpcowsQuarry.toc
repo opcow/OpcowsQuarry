@@ -1,0 +1,8 @@
+## Interface: 16001
+## Title: Opcow's Quarry
+## Version: 0.1.0
+## Notes: One button or key that finds the creature you're hunting, and an alert when its nameplate shows up.
+## Author: Opcow
+## IconTexture: Interface\Icons\INV_Misc_Spyglass_03
+## SavedVariables: OpcowsQuarryDB
+OpcowsQuarry.lua

@@ -1,0 +1,7 @@
+package-as: OpcowsQuarry
+
+manual-changelog: CHANGELOG.md
+
+ignore:
+  - .claude
+  - docs

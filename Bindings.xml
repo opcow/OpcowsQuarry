@@ -1,0 +1,4 @@
+<Bindings>
+    <Binding name="CLICK OpcowsQuarrySearch:LeftButton" header="OPCOWSQUARRY" category="ADDONS"/>
+    <Binding name="OPCOWSQUARRY_PICK" category="ADDONS">OpcowsQuarry_PickTarget()</Binding>
+</Bindings>
