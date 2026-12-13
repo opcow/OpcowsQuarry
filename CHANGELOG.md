@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.1.0 (2026-12-13)
 
 - First version: a button and key that run the hunting macro (/targetexact your quarry, skip it if dead, mark it) with the name filled in.
 - Pick a quarry from your target (its nameplate name when the target's own name is secret), the next creature you target, your quest objectives, a recent list, or /oq <name>.
